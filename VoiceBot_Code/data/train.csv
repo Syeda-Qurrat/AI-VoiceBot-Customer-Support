@@ -1,0 +1,154 @@
+text,label
+"where is my order",order_status
+"track my order",order_status
+"order status please",order_status
+"i want to know my order status",order_status
+"check my order status",order_status
+"my order details please",order_status
+"what is the status of my order",order_status
+"can you track my order",order_status
+"order update please",order_status
+"when will my order arrive",order_status
+"has my order shipped",order_status
+"is my order on the way",order_status
+"show me my order status",order_status
+"i need an update on my order",order_status
+"order tracking info",order_status
+"where has my order reached",order_status
+"tell me where my order is",order_status
+"my order hasn't arrived yet",order_status
+"status of order #1234",order_status
+"track my package",order_status
+"cancel my order",cancel_order
+"i want to cancel",cancel_order
+"please cancel order",cancel_order
+"cancel my purchase",cancel_order
+"stop my order",cancel_order
+"i need to cancel my order",cancel_order
+"cancel order now",cancel_order
+"please stop my order",cancel_order
+"how do i cancel my order",cancel_order
+"i changed my mind, cancel order",cancel_order
+"cancel my transaction",cancel_order
+"i want to cancel my recent purchase",cancel_order
+"remove my order",cancel_order
+"can i cancel my order",cancel_order
+"cancel subscription order",cancel_order
+"cancel delivery",cancel_order
+"i need refund",refund_request
+"refund my money",refund_request
+"i want my money back",refund_request
+"how to get refund",refund_request
+"please refund my payment",refund_request
+"request a refund",refund_request
+"i demand a refund",refund_request
+"can i get a refund",refund_request
+"refund my purchase",refund_request
+"money back please",refund_request
+"issue refund for my order",refund_request
+"when will i get refund",refund_request
+"refund status",refund_request
+"i was charged incorrectly, refund",refund_request
+"return my money",refund_request
+"payment failed",payment_issue
+"my payment is not working",payment_issue
+"unable to make payment",payment_issue
+"payment error",payment_issue
+"payment declined",payment_issue
+"transaction failed",payment_issue
+"my card got declined",payment_issue
+"payment not going through",payment_issue
+"error during checkout payment",payment_issue
+"payment gateway error",payment_issue
+"i cannot pay for my order",payment_issue
+"payment keeps failing",payment_issue
+"why is my payment failing",payment_issue
+"payment method not working",payment_issue
+"unable to complete payment",payment_issue
+"delivery is late",delivery_delay
+"why is delivery delayed",delivery_delay
+"my order is delayed",delivery_delay
+"late delivery issue",delivery_delay
+"order not delivered on time",delivery_delay
+"delivery taking too long",delivery_delay
+"where is my package it's late",delivery_delay
+"delay in shipping",delivery_delay
+"past estimated delivery date",delivery_delay
+"still not received",delivery_delay
+"delayed shipment",delivery_delay
+"my order is stuck",delivery_delay
+"no update on delivery",delivery_delay
+"late arrival of product",delivery_delay
+"tell me about product",product_info
+"product details",product_info
+"information about product",product_info
+"describe the product",product_info
+"what are product specs",product_info
+"more info on this item",product_info
+"features of this product",product_info
+"tell me specifications",product_info
+"dimensions and details",product_info
+"what is included in the box",product_info
+"product description please",product_info
+"is this product compatible",product_info
+"explain the product features",product_info
+"details of the item",product_info
+"help with my account",account_help
+"login issue",account_help
+"account problem",account_help
+"cannot access account",account_help
+"i forgot my password",account_help
+"account locked",account_help
+"reset my account",account_help
+"help logging in",account_help
+"my profile is not working",account_help
+"account settings error",account_help
+"can't sign in",account_help
+"email not recognized",account_help
+"two factor authentication issue",account_help
+"account recovery help",account_help
+"change account email",account_help
+"this is bad service",complaint
+"i want to complain",complaint
+"poor service",complaint
+"not satisfied with service",complaint
+"terrible experience",complaint
+"very unhappy with support",complaint
+"worst service ever",complaint
+"i am disappointed",complaint
+"complaint about delivery",complaint
+"bad customer service",complaint
+"frustrated with your service",complaint
+"you cheated me",complaint
+"unacceptable behavior",complaint
+"i will report this",complaint
+"service was awful",complaint
+"hello",greeting
+"hi there",greeting
+"hey",greeting
+"good morning",greeting
+"good evening",greeting
+"hello there",greeting
+"hi",greeting
+"greetings",greeting
+"good afternoon",greeting
+"hey there",greeting
+"hi how are you",greeting
+"hello support",greeting
+"morning",greeting
+"evening",greeting
+"subscription not working",subscription_issue
+"issue with subscription",subscription_issue
+"subscription problem",subscription_issue
+"cannot access subscription",subscription_issue
+"my subscription is inactive",subscription_issue
+"subscription payment failed but active",subscription_issue
+"renewal not applied",subscription_issue
+"subscription not showing",subscription_issue
+"i paid but no subscription",subscription_issue
+"subscription expired incorrectly",subscription_issue
+"help with subscription",subscription_issue
+"subscription access denied",subscription_issue
+"cancel subscription not working",subscription_issue
+"upgrade subscription error",subscription_issue
+"subscription features missing",subscription_issue
