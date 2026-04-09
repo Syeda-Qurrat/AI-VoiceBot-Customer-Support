@@ -193,15 +193,6 @@ streamlit run ui.py
 
 ---
 
-## 🎥 Demo
-
-✔ Upload / record voice
-✔ View transcription
-✔ See predicted intent
-✔ Listen to AI response
-
----
-
 ## ⚠️ Limitations
 
 * Small dataset limits generalization
