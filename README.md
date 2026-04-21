@@ -51,15 +51,25 @@ It processes **live or recorded audio**, understands user intent using a trained
 ## 🚀 Key Features
 
 ✨ **Live Voice Interaction** (microphone support)
+
 📁 Audio file upload support (.wav)
+
 🧠 Intent prediction with confidence score
+
 💬 Smart response generation
+
 🔊 Audio reply playback
+
 📊 ML evaluation (Accuracy, Precision, Recall, F1-score)
+
 📉 Confusion Matrix visualization
+
 📈 WER (Word Error Rate) calculation
+
 🌐 REST API endpoints
+
 🎨 Clean and interactive UI
+
 
 ---
 
